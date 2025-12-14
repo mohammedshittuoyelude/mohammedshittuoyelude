@@ -1,16 +1,27 @@
-## Hi there 👋
+# Mohammed Shittu-Oyelude
 
-<!--
-**mohammedshittuoyelude/mohammedshittuoyelude** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud / DevOps / Platform Engineer specializing in AWS infrastructure, Kubernetes reliability, and secure distributed systems.
 
-Here are some ideas to get you started:
+## What I Do
+- Design, operate, and troubleshoot production Kubernetes (EKS) and ECS platforms
+- Automate cloud infrastructure using Terraform and CI/CD pipelines
+- Lead incident response and root cause analysis for distributed systems
+- Build observability pipelines using OpenTelemetry, Prometheus, CloudWatch, and Grafana
+- Apply security and compliance principles (NIST 800-53, IAM least privilege, audit logging)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Technologies
+**Cloud:** AWS (EKS, ECS, EC2, VPC, IAM, Batch, S3, EFS, CloudWatch)  
+**Containers:** Kubernetes, Docker, CNI/IPAM, DNS  
+**IaC & CI/CD:** Terraform, CloudFormation, GitHub Actions  
+**Observability:** OpenTelemetry, Prometheus, Grafana, Fluent Bit  
+**Languages:** Python, Bash, SQL, Java  
+**Security:** NIST 800-53, SSP/SAR/POA&M, encryption, IAM governance  
+
+## Featured Projects
+- 🔧 **EKS SRE Runbooks** – Real-world Kubernetes troubleshooting playbooks
+- 📊 **Observability Pipeline** – Centralized logs & metrics with OpenTelemetry
+- 🏗️ **Terraform EKS Baseline** – Secure, production-ready EKS architecture
+- 🤖 **ML Analytics Projects** – Distributed ML and anomaly detection
+
+📍 Raleigh, NC  
+🔗 LinkedIn: www.linkedin.com/in/mohammed-shittu-oyelude-08283096
